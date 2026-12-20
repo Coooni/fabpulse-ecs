@@ -5,6 +5,9 @@
 ![Reference](https://img.shields.io/badge/Reference%20Impl-Python%203.10%2B%20%7C%20Zero--Dep-3776AB)
 ![Production Heritage](https://img.shields.io/badge/Production%20Heritage-C%23%20%2F%20.NET%20%7C%20MySQL%20%2F%20SQL%20Server-512BD4)
 
+<img width="1344" height="756" alt="ECS" src="https://github.com/user-attachments/assets/6aae8ea3-829a-436f-aace-4bf86882ef36" />
+
+
 > **Portfolio Note:** This repository is an anonymized **engineering case study** paired with a **clean-room Python reference implementation** (with synthetic data and automated tests). It distills the multi-service architecture, ETL pipeline, shop-floor tablet workflow, and automated SMS/Email escalation engine from a production semiconductor factory monitoring & Escalation Call System (~30K LOC across four C# / .NET applications backed by SQL Server and MySQL). No proprietary employer code, credentials, or internal data are included.
 
 ## Ownership & Scope
